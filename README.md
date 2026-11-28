@@ -1,18 +1,19 @@
 AI Business Knowledge Assistant
-An AI-powered RAG (Retrieval-Augmented Generation) application built using Python, ChromaDB, Gemini AI, and Streamlit.
+An AI-powered Retrieval-Augmented Generation (RAG) application built using Python, Gemini AI, ChromaDB, and Streamlit.
 
 Features
-Document loading
+Document ingestion
 Text chunking
-Vector database storage using ChromaDB
-Semantic search
-Gemini-powered question answering
+Vector search with ChromaDB
+Gemini AI integration
 Streamlit web interface
+Context-aware question answering
 Tech Stack
 Python
-Gemini API
+Gemini AI
 ChromaDB
 Streamlit
 dotenv
-Installation
+Run Locally
 pip install -r requirements.txt
+streamlit run app.py
